@@ -1,0 +1,3 @@
+# Release fingerprints for 2026-12-12 (UTC). Method v1: see README.md.
+# release went_live_at items root fingerprint
+3662 2026-12-12T01:20:08.671977Z 223830 2f998eb737e9fd80ce791295b6cdb720e45c348e16a0ab84220186e633e961b5 42372a652959b223ffd837aff89e5a1428f204fd1e4b29d794db06d168f6b3fb
